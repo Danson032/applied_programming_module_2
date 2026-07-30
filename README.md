@@ -9,7 +9,7 @@ The Student Task Manager is a mobile application designed to help students organ
 The purpose of creating this software was to strengthen my understanding of React Native, mobile user interface design, navigation between screens, state management, and local data persistence.
 
 **Software Demo Video:**
-
+https://youtu.be/l6SRlf1KKcA 
 ---
 
 ## Development Environment
